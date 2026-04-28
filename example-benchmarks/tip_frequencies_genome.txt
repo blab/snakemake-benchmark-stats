@@ -1,0 +1,2 @@
+s	h:m:s	max_rss	max_vms	max_uss	max_pss	io_in	io_out	mean_load	cpu_time	jobid	rule_name	wildcards	params	threads	cpu_usage	resources	input_size_mb
+4.8205	0:00:04	237.23	523.58	159.05	179.99	0.00	2.14	84.41	4.56	19	tip_frequencies	{'build': 'genome'}	{'strain_id': 'accession', 'min_date': '2000-01-01', 'max_date': '6M', 'narrow_bandwidth': 0.2, 'wide_bandwidth': 0.6}	1	406.88	{'_cores': 1, '_nodes': 1, 'tmpdir': '/tmp'}	{'results/genome/tree.nwk': 0.1077280044555664, 'results/metadata.tsv': 13.707243919372559}

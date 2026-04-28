@@ -1,0 +1,2 @@
+s	h:m:s	max_rss	max_vms	max_uss	max_pss	io_in	io_out	mean_load	cpu_time	jobid	rule_name	wildcards	params	threads	cpu_usage	resources	input_size_mb
+10.6888	0:00:10	283.16	628.55	206.67	232.36	0.00	30.95	90.47	10.58	14	tree	{'build': 'N450'}	{}	1	967.01	{'_cores': 1, '_nodes': 1, 'tmpdir': '/tmp'}	{'results/N450/aligned.fasta': 1.4670467376708984}

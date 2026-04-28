@@ -1,0 +1,2 @@
+s	h:m:s	max_rss	max_vms	max_uss	max_pss	io_in	io_out	mean_load	cpu_time	jobid	rule_name	wildcards	params	threads	cpu_usage	resources	input_size_mb
+43.7145	0:00:43	251.46	557.18	173.39	200.90	0.00	0.00	33.72	15.24	10	traits	{'build': 'genome'}	{'columns': ['country', 'region'], 'sampling_bias_correction': 3, 'strain_id': 'accession'}	1	1474.00	{'_cores': 1, '_nodes': 1, 'tmpdir': '/tmp'}	{'results/genome/tree.nwk': 0.1077280044555664, 'results/metadata.tsv': 13.707243919372559}

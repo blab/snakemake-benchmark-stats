@@ -1,0 +1,2 @@
+s	h:m:s	max_rss	max_vms	max_uss	max_pss	io_in	io_out	mean_load	cpu_time	jobid	rule_name	wildcards	params	threads	cpu_usage	resources	input_size_mb
+1641.2715	0:27:21	1170.19	1474.57	1100.63	1134.97	0.00	0.00	99.62	1635.36	2	refine	{'build': 'genome'}	{'coalescent': 'opt', 'date_inference': 'marginal', 'clock_filter_iqd': 8, 'strain_id': 'accession'}	1	163497.98	{'_cores': 1, '_nodes': 1, 'tmpdir': '/tmp'}	{'results/genome/tree_raw.nwk': 0.09907722473144531, 'results/genome/aligned.fasta': 45.78752422332764, 'results/metadata.tsv': 13.707243919372559}

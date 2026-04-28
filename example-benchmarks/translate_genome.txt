@@ -1,0 +1,2 @@
+s	h:m:s	max_rss	max_vms	max_uss	max_pss	io_in	io_out	mean_load	cpu_time	jobid	rule_name	wildcards	params	threads	cpu_usage	resources	input_size_mb
+9.0047	0:00:09	302.48	581.18	234.92	268.26	0.00	0.00	89.73	8.57	9	translate	{'build': 'genome'}	{}	1	808.01	{'_cores': 1, '_nodes': 1, 'tmpdir': '/tmp'}	{'results/genome/tree.nwk': 0.1077280044555664, 'results/genome/nt_muts.json': 74.08509826660156, '/nextstrain/build/phylogenetic/defaults/measles_reference_genome.gb': 0.033020973205566406}

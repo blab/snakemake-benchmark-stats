@@ -1,0 +1,2 @@
+s	h:m:s	max_rss	max_vms	max_uss	max_pss	io_in	io_out	mean_load	cpu_time	jobid	rule_name	wildcards	params	threads	cpu_usage	resources	input_size_mb
+363.7984	0:06:03	2474.17	2833.41	2402.20	2437.04	0.00	223.69	94.87	345.88	3	tree	{'build': 'genome'}	{}	1	34513.25	{'_cores': 1, '_nodes': 1, 'tmpdir': '/tmp'}	{'results/genome/aligned.fasta': 45.78752422332764}

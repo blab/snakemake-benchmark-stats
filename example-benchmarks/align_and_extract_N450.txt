@@ -1,0 +1,2 @@
+s	h:m:s	max_rss	max_vms	max_uss	max_pss	io_in	io_out	mean_load	cpu_time	jobid	rule_name	wildcards	params	threads	cpu_usage	resources	input_size_mb
+38.8186	0:00:38	17.54	218.94	14.26	14.90	0.00	7.50	40.19	16.10	16	align_and_extract_N450	{}	{'min_length': 400}	1	1560.01	{'_cores': 1, '_nodes': 1, 'tmpdir': '/tmp'}	{'results/sequences.fasta': 64.4362735748291, '/nextstrain/build/phylogenetic/defaults/measles_reference_N450.fasta': 0.0006055831909179688}

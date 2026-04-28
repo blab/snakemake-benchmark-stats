@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Snakemake benchmark stats</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+  <h1>Snakemake benchmark stats</h1>
+
+  <p>Run <code>snakemake --benchmark-extended …</code> with
+    <a href="https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#benchmark-rules">benchmarks</a>
+    on rules and then drag-and-drop the benchmark files onto this page.</p>
+
+  <p>Don’t have benchmark files handy? <a href="#" id="load-example">Load up an example</a>.</p>
+
+  <p><a href="https://github.com/blab/snakemake-stats">Source code</a></p>
+
+  <!-- File input -->
+  <div id="drop-zone">
+    <h2>Drag & drop benchmark files</h2>
+    <p>or</p>
+    <input type="file" id="file-input" multiple accept=".txt">
+  </div>
+
+  <!-- Dashboard (hidden initially) -->
+  <div id="dashboard" class="hidden">
+    <h2>Wildcards</h2>
+    <div id="wildcards" class="hidden">
+      <div id="wildcard-selectors">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+
+    <!-- Data Table -->
+    <div class="table-header">
+      <h2>Benchmarks <span id="row-count"></span></h2>
+    </div>
+    <div class="table-scroll">
+      <table id="data-table">
+        <thead>
+          <tr id="table-head-row">
+            <!-- Populated by JS -->
+          </tr>
+        </thead>
+        <tbody id="table-body">
+          <!-- Populated by JS -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+
+</html>
